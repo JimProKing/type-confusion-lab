@@ -8,7 +8,7 @@
 
 > 교육용이다. 직접 빌드한 `type_lab.exe` 를 대상으로 한다.
 
-**바로 시작:** [`실습설명서.md`](실습설명서.md) (GitHub 에서 바로 읽기) · `실습설명서.html` (체크·기록표가 되는 버전)
+**바로 시작:** [실습설명서 사이트](https://jimproking.github.io/type-confusion-lab/) (체크·기록표가 되는 버전) · [`실습설명서.md`](실습설명서.md) (GitHub 에서 바로 읽기)
 
 앞 실습: [seh-overflow-lab](https://github.com/JimProKing/seh-overflow-lab). 같은 방식(설명서 + `lab.py` + 정답지 `trace`)으로 되어 있다.
 
@@ -37,7 +37,8 @@
 | 파일 | 용도 |
 | --- | --- |
 | `실습설명서.md` | 단계별 설명서. GitHub 에서 바로 읽는다 |
-| `실습설명서.html` | 같은 내용의 인터랙티브 버전. 내려받아 브라우저로 연다. 체크 표시와 기록표는 브라우저에 저장된다 |
+| `실습설명서.html` | 같은 내용의 인터랙티브 버전. [사이트](https://jimproking.github.io/type-confusion-lab/)로 배포된다. 체크 표시와 기록표는 브라우저에 저장된다 |
+| `.github/workflows/pages.yml` | main 에 푸시하면 `실습설명서.html` 을 GitHub Pages 로 배포하는 GitHub Actions |
 | `type_lab.c` | 취약 프로그램 소스 (작은 문서 뷰어) |
 | `build.bat` | 빌드 스크립트. exe 세 개를 만든다 |
 | `lab.py` | 실습 도우미. payload.bin 생성, 위치 계산, 주소 검사, 패치 비교, 정답지(`trace`) |
@@ -54,7 +55,7 @@
 
 1. Visual Studio(C++ 빌드 도구, x86), Python 3, x32dbg 를 설치한다.
 2. `build.bat` 을 더블클릭한다. 점검 결과에 `[NG]` 가 없으면 된다.
-3. `실습설명서.md`(또는 `.html`)를 열고 위에서 아래로 한 단계씩 따라간다.
+3. [실습설명서 사이트](https://jimproking.github.io/type-confusion-lab/)(또는 `실습설명서.md`)를 열고 위에서 아래로 한 단계씩 따라간다.
 
 설명서에 적힌 주소(`004010A0` 등)는 예시이며 빌드 환경에 따라 달라진다. 내 빌드의 정답은 `python lab.py check` 로 확인한다.
 
