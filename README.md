@@ -1,5 +1,9 @@
 # Type Confusion 실습 (x86 Windows, x32dbg)
 
+### ▶ 실습설명서 바로 열기: https://jimproking.github.io/type-confusion-lab/
+
+<sub>브라우저에서 바로 따라 할 수 있는 인터랙티브 설명서다. 단계별 체크와 기록표가 저장된다.</sub>
+
 > 보안 공부 기록 #2 — 오버플로우가 하나도 없는데 EIP 가 넘어간다.
 
 패치 디핑 리포트를 읽다 보면 "type confusion" 이라는 말이 계속 나오는데, 패치는 늘 `cmp` 한 줄이었다.
