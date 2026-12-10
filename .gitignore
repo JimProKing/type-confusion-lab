@@ -1,0 +1,11 @@
+# 빌드 산출물 (build.bat 으로 직접 만든다)
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.map
+# 실습 중에 생기는 파일
+payload.bin
+leak.bin
+values.json
+__pycache__/
