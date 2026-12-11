@@ -12,7 +12,9 @@
 
 > 교육용이다. 직접 빌드한 `type_lab.exe` 를 대상으로 한다.
 
-**바로 시작:** [실습설명서 사이트](https://jimproking.github.io/type-confusion-lab/) (체크·기록표가 되는 버전) · [`실습설명서.md`](실습설명서.md) (GitHub 에서 바로 읽기)
+**바로 시작:** [실습설명서 사이트](https://jimproking.github.io/type-confusion-lab/) (체크·기록표가 되는 버전) · [`실습설명서.md`](실습설명서.md) (GitHub 에서 바로 읽기) · [영상으로 보기 (YouTube)](https://www.youtube.com/watch?v=AUedIVZ2S4U)
+
+[![Type confusion 실습 영상](https://img.youtube.com/vi/AUedIVZ2S4U/hqdefault.jpg)](https://www.youtube.com/watch?v=AUedIVZ2S4U)
 
 앞 실습: [seh-overflow-lab](https://github.com/JimProKing/seh-overflow-lab). 같은 방식(설명서 + `lab.py` + 정답지 `trace`)으로 되어 있다.
 
